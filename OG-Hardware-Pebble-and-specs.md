@@ -49,3 +49,13 @@ Texas Instruments DRV2603 Motor Driver
 Lipo 150 mAh, 0.57 Wh, 3.8 V
 
 Source: https://www.ifixit.com/Teardown/Pebble+Time+Teardown/42382
+
+
+Current mcu in pebble
+Seems like there are multiple different stm mcu type each generation, all of them are ARM M3 cores
+
+Pebble classic MCU : http://www.st.com/resource/en/datasheet/stm32f205rb.pdf
+
+Pebble Time MCU: http://www.st.com/resource/en/datasheet/stm32f411re.pdf
+
+Pebble 2 MCU: http://www.st.com/resource/en/datasheet/stm32f765bg.pdf
